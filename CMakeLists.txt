@@ -6,4 +6,7 @@ set(CMAKE_CXX_STANDARD 20)
 add_executable(15-puzzle src/main.cpp
         src/Tile.cpp
         src/Tile.h
+        src/Board.cpp
+        src/Board.h
+        src/globals.h
 )
