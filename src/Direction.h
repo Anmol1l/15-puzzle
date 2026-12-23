@@ -16,11 +16,11 @@ public:
 private:
     Type m_direction {};
 public:
-    explicit Direction(Type t)
+    Direction(Type t)
         : m_direction {t}
     { };
     Direction operator-(Type dir) const;
-
+    Type getDirection() const { return m_direction; }
     static Direction getRandomDirection();
     friend std::ostream& operator<<(std::ostream& out, const Direction& direction);
 

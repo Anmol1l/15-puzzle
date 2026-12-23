@@ -13,4 +13,6 @@ add_executable(15-puzzle src/main.cpp
         src/Direction.cpp
         src/Direction.h
         src/Random.h
+        src/Point.cpp
+        src/Point.h
 )
