@@ -22,7 +22,7 @@ public:
         }
     }
 
-    friend std::ostream& operator<<(std::ostream& out, Board board);
+    friend std::ostream& operator<<(std::ostream& out, Board& board);
 };
 
 #endif //INC_15_PUZZLE_BOARD_H

@@ -7,7 +7,7 @@ void printConsoleLines() {
     }
 }
 
-std::ostream& operator<<(std::ostream& out, Board board) {
+std::ostream& operator<<(std::ostream& out, Board& board) {
     printConsoleLines();
 
     int count {1};
