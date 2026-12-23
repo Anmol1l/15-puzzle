@@ -3,8 +3,8 @@
 #include "Direction.h"
 
 struct Point {
-    int m_x {};
-    int m_y {};
+    int x {};
+    int y {};
     Point getAdjacentPoint(Direction d) const;
     friend bool operator==(const Point& p1, const Point& p2);
     friend bool operator!=(const Point& p1, const Point& p2);

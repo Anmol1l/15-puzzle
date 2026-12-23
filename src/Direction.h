@@ -19,7 +19,7 @@ public:
     Direction(Type t)
         : m_direction {t}
     { };
-    Direction operator-(Type dir) const;
+    Direction operator-() const;
     Type getDirection() const { return m_direction; }
     static Direction getRandomDirection();
     friend std::ostream& operator<<(std::ostream& out, const Direction& direction);

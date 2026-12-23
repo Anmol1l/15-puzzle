@@ -3,16 +3,16 @@
 #include <iostream>
 
 
-Direction Direction::operator-(const Type dir) const {
-    if (dir == up)
-        return Direction(down);
-    if (dir == down)
-        return Direction(up);
-    if (dir == left)
-        return Direction(right);
-    if (dir == right)
-        return Direction (left);
-    return Direction(max_directions);
+Direction Direction::operator-() const {
+    if (m_direction == up)
+        return down;
+    if (m_direction == down)
+        return up;
+    if (m_direction == left)
+        return right;
+    if (m_direction == right)
+        return left;
+    return max_directions;
 }
 
 Direction Direction::getRandomDirection() {
@@ -23,22 +23,22 @@ Direction Direction::getRandomDirection() {
 std::ostream& operator<<(std::ostream& out, const Direction& direction) {
     switch (direction.m_direction) {
         case Direction::up:
-            std::cout << "up";
+            out << "up";
             break;
         case Direction::down:
-            std::cout << "down";
+            out << "down";
             break;
         case Direction::left:
-            std::cout << "left";
+            out << "left";
             break;
         case Direction::right:
-            std::cout << "right";
+            out << "right";
             break;
         case Direction::max_directions:
-            std::cout << "?";
+            out << "?";
             break;
         default:
-            std::cout << "???";
+            out << "???";
     }
     return out;
 }

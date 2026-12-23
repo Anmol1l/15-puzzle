@@ -39,14 +39,17 @@ namespace UserInput {
 
 int main()
 {
-    std::cout << std::boolalpha;
-    std::cout << (Point{ 1, 1 }.getAdjacentPoint(Direction::up)    == Point{ 1, 0 }) << '\n';
-    std::cout << (Point{ 1, 1 }.getAdjacentPoint(Direction::down)  == Point{ 1, 2 }) << '\n';
-    std::cout << (Point{ 1, 1 }.getAdjacentPoint(Direction::left)  == Point{ 0, 1 }) << '\n';
-    std::cout << (Point{ 1, 1 }.getAdjacentPoint(Direction::right) == Point{ 2, 1 }) << '\n';
-    std::cout << (Point{ 1, 1 } != Point{ 2, 1 }) << '\n';
-    std::cout << (Point{ 1, 1 } != Point{ 1, 2 }) << '\n';
-    std::cout << !(Point{ 1, 1 } != Point{ 1, 1 }) << '\n';
-
+    Board board{};
+    std::cout << board;
+    while (true) {
+        char ch = UserInput::getCommandFromUser();
+        if (ch == 'q') {
+            std::cout << "\n\nBye!\n\n";
+            break;
+        }
+        Direction dir = UserInput::convertToDirection(ch);
+        board.moveTile(dir);
+        std::cout << board;
+    }
     return 0;
 }
