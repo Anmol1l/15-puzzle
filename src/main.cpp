@@ -40,6 +40,7 @@ namespace UserInput {
 int main()
 {
     Board board{};
+    board.randomise();
     std::cout << board;
     while (true) {
         char ch = UserInput::getCommandFromUser();
@@ -50,6 +51,11 @@ int main()
         Direction dir = UserInput::convertToDirection(ch);
         board.moveTile(dir);
         std::cout << board;
+        Board solved {};
+        if (board == solved) {
+            std::cout << "\n\nYou won!\n\n";
+            break;
+        }
     }
     return 0;
 }

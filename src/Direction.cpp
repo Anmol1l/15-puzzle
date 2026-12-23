@@ -16,8 +16,8 @@ Direction Direction::operator-() const {
 }
 
 Direction Direction::getRandomDirection() {
-    int num {Random::get(0,Type::max_directions -1)};
-    return Direction(static_cast<Type>(num));
+    int num {Random::get(0,max_directions -1)};
+    return static_cast<Type>(num);
 }
 
 std::ostream& operator<<(std::ostream& out, const Direction& direction) {
