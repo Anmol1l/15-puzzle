@@ -10,4 +10,7 @@ add_executable(15-puzzle src/main.cpp
         src/Board.h
         src/globals.h
         src/InputValidation.h
+        src/Direction.cpp
+        src/Direction.h
+        src/Random.h
 )
